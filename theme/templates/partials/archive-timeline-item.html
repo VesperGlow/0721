@@ -1,0 +1,7 @@
+<article class="archive-timeline-item" data-infinite-item data-post-url="{{ card.rel | safe }}">
+  <time datetime="{{ card.date_iso }}">{{ card.date_mmdd }}</time>
+  <div class="archive-timeline-body">
+    <h3><a href="{{ card.rel | safe }}">{{ card.title }}</a></h3>
+    <p>{{ card.summary }}</p>
+  </div>
+</article>

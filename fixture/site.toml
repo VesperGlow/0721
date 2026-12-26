@@ -1,0 +1,15 @@
+title = 'Lilium'
+base_url = 'https://example.com/'
+default_language = 'zh-cn'
+summary_length = 90
+
+[languages.zh-cn]
+locale = 'zh-CN'
+description = '静态博客构建器示例站点。'
+weight = 1
+has_cjk = true
+
+[languages.en]
+locale = 'en'
+description = 'Example site for the Lilium static blog builder.'
+weight = 2

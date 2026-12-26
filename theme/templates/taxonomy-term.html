@@ -1,0 +1,14 @@
+{% extends "baseof.html" %}
+{% block main %}
+  <section class="collection-page" data-infinite-feed="{% if is_category %}cards{% else %}list{% endif %}" data-infinite-root="{{ list_root_url }}">
+    <h1 class="sr-only">{{ page.title }}</h1>
+    {% if is_category %}
+      {% include "partials/category-nav.html" %}
+      {% include "partials/cover-card-grid.html" %}
+    {% else %}
+      {% include "partials/post-card-list.html" %}
+    {% endif %}
+    {% include "partials/infinite-pagination.html" %}
+  </section>
+  <script src="{{ asset("js/infinite-feed.js") | safe }}" defer></script>
+{% endblock %}

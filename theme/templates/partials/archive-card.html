@@ -1,0 +1,18 @@
+<article class="archive-card{% if card.cover_url %} has-cover{% endif %}" data-infinite-item data-post-url="{{ card.rel | safe }}">
+  {% if card.cover_url %}
+  <a class="archive-card-cover" href="{{ card.rel | safe }}" aria-label="{{ t("readPost", Title=card.title) }}">
+    <img src="{{ card.cover_url | safe }}" alt="" loading="lazy" decoding="async"{% if card.cover_position %} style="object-position: {{ card.cover_position }}"{% endif %}{% if card.cover_srcset %} srcset="{{ card.cover_srcset | safe }}" sizes="auto, (max-width: 699px) calc(100vw - 40px), (max-width: 1099px) calc((100vw - 64px) / 2), 368px"{% endif %}>
+  </a>
+  {% endif %}
+  <div class="archive-card-body">
+    <div class="archive-card-meta">
+      <time datetime="{{ card.date_iso }}">{{ card.date_display }}</time>
+      {% for category in card.categories_raw %}<span>{{ category }}</span>{% endfor %}
+    </div>
+    <h2><a href="{{ card.rel | safe }}">{{ card.title }}</a></h2>
+    <p class="archive-card-summary">{{ card.summary }}</p>
+    <div class="archive-card-footer">
+      <a class="read-more" href="{{ card.rel | safe }}" aria-label="{{ t("readPost", Title=card.title) }}">{{ t("readMore") }} <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</article>

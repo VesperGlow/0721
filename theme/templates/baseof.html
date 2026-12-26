@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="{{ site.locale }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ page.description_meta }}">
+  <meta name="author" content="{{ site.title }}">
+  <meta id="theme-color" name="theme-color" content="#f3f5f2">
+  <script>{{ theme_js | safe }}</script>
+  <title>{% if page.is_home %}{{ site.title }}{% else %}{{ page.title }} · {{ site.title }}{% endif %}</title>
+  {% include "partials/favicon.html" %}
+  <link rel="canonical" href="{{ page.canonical | safe }}">
+  {% for tr in page.all_translations %}<link rel="alternate" hreflang="{{ tr.locale }}" href="{{ tr.permalink | safe }}">{% if tr.lang == "zh-cn" %}<link rel="alternate" hreflang="x-default" href="{{ tr.permalink | safe }}">{% endif %}{% endfor %}
+  {{ page.internal_meta | safe }}
+  <link rel="stylesheet" href="{{ asset("css/style.css") | safe }}">
+  {% if page.is_post %}<link rel="stylesheet" href="{{ asset("css/article.css") | safe }}">{% endif %}
+  <script src="{{ asset("js/site.js") | safe }}" defer></script>
+  <link rel="alternate" type="application/rss+xml" href="{% if page.rss_rel %}{{ page.rss_rel | safe }}{% else %}{{ site.rss_rel | safe }}{% endif %}" title="{{ site.title }}">
+  <link rel="alternate" type="application/feed+json" href="{{ site.jsonfeed_rel | safe }}" title="{{ site.title }}">
+</head>
+<body{% if page.layout == "archives" %} class="archives-page"{% elif page.is_post %} class="post-page"{% endif %}>
+  <a class="skip-link" href="#main-content">{{ t("skipToContent") }}</a>
+  {% include "partials/site-header.html" %}
+
+  {% if page.is_post %}
+  <div class="docs-shell">
+  {% endif %}
+  <main id="main-content" class="shell{% if page.layout == "archives" %} archive-shell{% endif %}{% if page.is_post %} article-shell{% endif %}">
+    {% block main %}{% endblock %}
+  </main>
+  {% if page.is_post %}
+    {% include "partials/article-list-sidebar.html" %}
+  </div>
+  {% endif %}
+
+  {% include "partials/site-footer.html" %}
+  {% include "partials/back-to-top.html" %}
+</body>
+</html>

@@ -1,0 +1,18 @@
+[Unit]
+Description=Lilium blog builder
+After=network-online.target
+Wants=network-online.target
+
+[Container]
+Image=ghcr.io/vesperglow/lilium:latest
+ContainerName=lilium
+UserNS=keep-id
+Volume=%h/lilium:/lilium:z
+AutoUpdate=registry
+
+[Service]
+Restart=on-failure
+TimeoutStartSec=900
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,22 @@
+<aside class="sidebar-nav" id="sidebar-nav" aria-labelledby="sidebar-timeline-heading">
+  <div class="sidebar-nav-inner">
+    <p class="sidebar-heading" id="sidebar-timeline-heading">{{ t("sidebarTimelineHeading") }}</p>
+    <div class="sidebar-timeline" data-sidebar-timeline>
+      {% for group in timeline %}
+        <section class="sidebar-timeline-year">
+          <span class="sidebar-timeline-year-label">{{ group.year }}</span>
+          <ul>
+            {% for p in group.posts %}
+              <li>
+                <a href="{{ p.rel | safe }}"{% if page.rel_permalink == p.rel %} class="active" aria-current="page"{% endif %}>
+                  <time datetime="{{ p.date_iso }}">{{ p.date_mmdd }}</time>
+                  <span>{{ p.title }}</span>
+                </a>
+              </li>
+            {% endfor %}
+          </ul>
+        </section>
+      {% endfor %}
+    </div>
+  </div>
+</aside>

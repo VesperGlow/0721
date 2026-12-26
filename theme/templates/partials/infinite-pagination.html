@@ -1,0 +1,7 @@
+{% if list_next_url or list_page > 1 %}
+  <nav class="infinite-pagination" data-infinite-pagination data-loading="{{ t("loadingArticles") }}" data-error="{{ t("loadArticlesError") }}" aria-label="{{ t("pagination") }}">
+    {% if list_page > 1 %}<a href="{{ list_root_url | safe }}" aria-label="{{ t("firstPageLabel") }}">{{ t("firstPage") }}</a>{% endif %}
+    {% if list_next_url %}<a class="infinite-next" href="{{ list_next_url | safe }}" data-infinite-next rel="next">{{ t("loadMoreArticles") }}</a>{% endif %}
+    <span class="infinite-status" data-infinite-status role="status" aria-live="polite"></span>
+  </nav>
+{% endif %}

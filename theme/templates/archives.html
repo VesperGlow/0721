@@ -1,0 +1,22 @@
+{% extends "baseof.html" %}
+{% block main %}
+  <section class="archive-layout" data-infinite-feed="timeline" data-infinite-root="{{ list_root_url }}">
+    <h1 class="sr-only">{{ page.title }}</h1>
+    <div class="archive-timeline-list" data-infinite-items aria-label="{{ t("archiveTimelineListLabel") }}">
+      {% for group in archive_years %}
+        <section class="archive-timeline-year" data-infinite-year="{{ group.year }}">
+          <h2>{{ group.year }}</h2>
+          <div class="archive-timeline-items" data-infinite-year-items>
+            {% for card in group.cards %}
+              {% include "partials/archive-timeline-item.html" %}
+            {% endfor %}
+          </div>
+        </section>
+      {% else %}
+        <p class="empty">{{ t("archiveEmpty") }}</p>
+      {% endfor %}
+    </div>
+    {% include "partials/infinite-pagination.html" %}
+  </section>
+  <script src="{{ asset("js/infinite-feed.js") | safe }}" defer></script>
+{% endblock %}

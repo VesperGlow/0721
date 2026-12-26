@@ -1,0 +1,9 @@
+{% extends "baseof.html" %}
+{% block main %}
+  <section class="collection-page home-page" data-infinite-feed="cards" data-infinite-root="{{ list_root_url }}">
+    <h1 class="sr-only">{{ site.title }}</h1>
+    {% include "partials/cover-card-grid.html" %}
+    {% include "partials/infinite-pagination.html" %}
+  </section>
+  <script src="{{ asset("js/infinite-feed.js") | safe }}" defer></script>
+{% endblock %}

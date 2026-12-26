@@ -1,0 +1,9 @@
+{% set current_category = list_root_url | default(page.rel_permalink) %}
+<nav class="category-nav" aria-label="{{ t("filterByCategory") }}">
+  <ul class="nav-links">
+    <li><a class="nav-link" href="{{ site.home_rel | safe }}categories/"{% if current_category == site.home_rel ~ "categories/" %} aria-current="page"{% endif %}>{{ t("all") }}</a></li>
+    {% for category in category_links %}
+      <li><a class="nav-link" href="{{ category.rel | safe }}"{% if current_category == category.rel %} aria-current="page"{% endif %}>{{ category.title }}</a></li>
+    {% endfor %}
+  </ul>
+</nav>

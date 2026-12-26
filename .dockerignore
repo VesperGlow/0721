@@ -1,0 +1,18 @@
+# 无需进入静态站镜像构建上下文的内容。
+.git
+.github
+.claude
+public/
+ssg/target/
+node_modules/
+*.log
+public-dev/
+.ssg-build-*/
+.ssg-previous-*/
+dist/
+fixture/public/
+fixture/public-dev/
+fixture/.public*.lock
+fixture/.ssg-build-*/
+fixture/.ssg-previous-*/
+lilium/

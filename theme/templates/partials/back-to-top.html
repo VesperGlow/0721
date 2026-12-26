@@ -1,0 +1,10 @@
+<button class="back-to-top" type="button" aria-label="{{ t("backToTop") }}" data-back-to-top
+  data-label="{{ t("backToTop") }}" data-progress-label="{{ t("readingProgress", Count="{count}") }}" hidden>
+  <svg class="back-to-top-progress" viewBox="0 0 44 44" aria-hidden="true">
+    <circle cx="22" cy="22" r="19" pathLength="100"></circle>
+  </svg>
+  <svg class="back-to-top-icon" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="m6 11 6-6 6 6M12 5v14"></path>
+  </svg>
+</button>
+<script type="module" src="{{ asset("js/back-to-top.js") | safe }}"></script>

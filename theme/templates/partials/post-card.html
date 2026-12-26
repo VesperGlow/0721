@@ -1,0 +1,13 @@
+<article class="post-card" data-infinite-item data-post-url="{{ card.rel | safe }}">
+  <time class="post-date" datetime="{{ card.date_iso }}">
+    <strong>{{ card.date_mmdd }}</strong>
+    <span>{{ card.year }}</span>
+  </time>
+  <div class="post-card-body">
+    <h2><a href="{{ card.rel | safe }}">{{ card.title }}</a></h2>
+    <div class="post-card-summary">
+      <p>{{ card.summary }}</p>
+      <a class="read-more" href="{{ card.rel | safe }}" aria-label="{{ t("readPost", Title=card.title) }}">{{ t("readMore") }} <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</article>

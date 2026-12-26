@@ -1,0 +1,149 @@
+[skipToContent]
+other = "Skip to content"
+[pageEyebrow]
+other = "Page"
+[searchArticles]
+other = "Search posts"
+[headerSearchPlaceholder]
+other = "Search posts..."
+[clear]
+other = "Clear"
+[clearSearch]
+other = "Clear search"
+[search]
+other = "Search"
+[searching]
+other = "Searching..."
+[headerSearchEmpty]
+other = "No matching posts found."
+[headerSearchUnavailable]
+other = "Search is temporarily unavailable. Please try again later."
+[searchResults]
+other = "Search results"
+[headerSearchCount]
+other = "{{ .Count }} results"
+[headerSearchMore]
+other = "Load more"
+[empty]
+other = "Nothing here yet."
+[archiveEmpty]
+other = "There are no posts to archive yet."
+[all]
+other = "All"
+[filterByCategory]
+other = "Filter by category"
+[postTags]
+other = "Post tags"
+[readPost]
+other = "Read {{ .Title }}"
+[readMore]
+other = "Read more"
+[postFallback]
+other = "Post"
+[readingTime]
+other = "{{ .Count }} min read"
+[spoilerWarning]
+other = "Spoiler warning:"
+[tableOfContents]
+other = "Table of contents"
+[sidebarToc]
+other = "Article table of contents"
+[pagination]
+other = "Post pagination"
+[firstPage]
+other = "« First"
+[firstPageLabel]
+other = "Go to first page"
+[currentPageLabel]
+other = "Page {{ .Number }}"
+[mainNavigation]
+other = "Main navigation"
+[brandHomeLabel]
+other = "{{ .Title }}, return home"
+[searchLabel]
+other = "Search"
+[themeToLight]
+other = "Switch to light mode"
+[themeToDark]
+other = "Switch to dark mode"
+[backToTop]
+other = "Back to top"
+[languageSwitcher]
+other = "切换到中文"
+[imagePreview]
+other = "Image preview"
+[previousImage]
+other = "Previous image"
+[nextImage]
+other = "Next image"
+[imagePreviewControls]
+other = "Image preview controls"
+[zoomOut]
+other = "Zoom out"
+[resetZoom]
+other = "Reset image zoom"
+[resetZoomAt]
+other = "Reset image zoom, currently {{ .Scale }}x"
+[zoomIn]
+other = "Zoom in"
+[uptimeLabel]
+other = "Time writing"
+[uptimeFallback]
+other = "Since the first post"
+[uptimeFormat]
+other = "Writing for {days}d {hours}h {minutes}m {seconds}s"
+[archiveTimelineListLabel]
+other = "Post timeline"
+[notFoundTitle]
+other = "Page not found"
+[notFoundDescription]
+other = "There is no page at this address. Return home to continue reading."
+[backHome]
+other = "Back home"
+[dateFormat]
+other = "%B %-d, %Y"
+[subscribeTitle]
+other = "Subscribe"
+[subscribeDescription]
+other = "Follow new posts in your favorite reader."
+[subscribeRSS]
+other = "RSS"
+[subscribeJSONFeed]
+other = "JSON Feed"
+[statsLabel]
+other = "Blog stats"
+[statsPosts]
+other = "Posts"
+[statsWords]
+other = "Words"
+[readingProgress]
+other = "Reading progress {{ .Count }}%"
+[navArchives]
+other = "Archive"
+[navCategories]
+other = "Categories"
+[navAbout]
+other = "About"
+[navClose]
+other = "Close navigation"
+[navToggle]
+other = "Open navigation menu"
+[sidebarTimelineHeading]
+other = "Article timeline"
+[categoryGameDescription]
+other = "Stories, characters, and the impressions left by visual novels and games."
+[categorySiteDescription]
+other = "Building a personal blog, digital life, and finding a place for these words."
+[categoryDescription]
+other = "Thoughts and notes about {{ .Title }}."
+[navHome]
+other = "Home"
+
+[loadMoreArticles]
+other = "Load more posts"
+
+[loadingArticles]
+other = "Loading posts…"
+
+[loadArticlesError]
+other = "Could not load posts. Select the link to retry."

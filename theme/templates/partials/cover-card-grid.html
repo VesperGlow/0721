@@ -1,0 +1,7 @@
+<div class="post-card-grid" data-infinite-items>
+  {% for card in cards %}
+    {% include "partials/archive-card.html" %}
+  {% else %}
+    <p class="empty">{{ t("archiveEmpty") }}</p>
+  {% endfor %}
+</div>
